@@ -28,7 +28,14 @@ R and relevant statistical packages.
 Clinical data analysis, statistical modelling, data visualisation, missing-data handling and reproducible R programming.
 
 ## Figures and Results
-Selected figures and a summary of findings will be added here.
+## Key Findings
+Summary of the statistical findings, associations and confounding assessment.
+
+## Data Visualisation
+Selected figures illustrating LDL and HDL cholesterol distributions and relevant comparisons.
+
+## Limitations
+Consideration of missing LDL measurements and the limit of detection (50 mg/dL).
 
 ## Code
 R scripts are not included in this public portfolio.
